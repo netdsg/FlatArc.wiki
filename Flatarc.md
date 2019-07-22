@@ -24,7 +24,7 @@ When creating Authentication classes the following attributes are required:
 * Authentication Class Name - Locally significant name that FlatArc will use to manage this class
 * Username - The username used to log into the subject device
 * Method (password/key) - The method of authentication to be used by the subject device.
-* Secret (password/key) - The actual password or private key necessary to log into the subject device.
+* Secret - The actual password or private key necessary to log into the subject device.
 # Backup Jobs
 Backup Jobs are sets of attributes that enable flatarc to access the configurations or files/directories that will be backed up.  The following attributes are required:
 * Job Name - Locally significant name that FlatArc will use to manage this backup job
