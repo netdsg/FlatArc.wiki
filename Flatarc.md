@@ -18,6 +18,13 @@ Use flatarcManage.py to create Authorization Classes. It's recommended to create
 * If password is chosen you'll be prompted for a the password
 * If Key is chosen the user will be prompted for the private ssh key
 * The secrets are encrypted and written to disk in the /usr/local/flatarc/auth_class directory.
+
+When creating Authentication classes the following attributes are required:
+
+* Authentication Class Name - Locally significant name that FlatArc will use to manage this class
+* Username - The username used to log into the subject device
+* Method (password/key) - The method of authentication to be used by the subject device.
+* Secret (password/key) - The actual password or private key necessary to log into the subject device.
 # Backup Jobs
 Backup Jobs are sets of attributes that enable flatarc to access the configurations or files/directories that will be backed up.  The following attributes are required:
 * Job Name - Locally significant name that FlatArc will use to manage this backup job
